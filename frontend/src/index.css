@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+a.active hr{
+    display: block;
+}
+*{
+    font-family: Outfit;
+}
+
+.prata-regular {
+    font-family: "Prata",serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@media (max-width:640px) {
+    a.active {
+        background-color: black;
+        color: white;
+    }
+}
+
+/* Efek kilauan saat ikon diklik */
+.active-burst {
+  animation: burst 0.5s ease-out;
+}
+
+@keyframes burst {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.3); opacity: 0.5; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+/* Menghapus highlight hitam/biru saat klik di mobile */
+/* Mengatur Font */
+* {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Mengatur agar tidak ada highlight biru/hitam saat ditekan di HP */
+a, button, div {
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+/* Memastikan scrollbar hilang tapi fungsi slide tetap jalan */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; /* Ini kunci kelancaran slide di HP */
+}
+/* Paksa semua elemen di dalam CategoryMenu untuk menerima touch action */
+.category-container {
+  touch-action: pan-x !important;
+  -webkit-overflow-scrolling: touch !important;
+  overflow-x: auto !important;
+}
+/* Pastikan NavLink tidak membawa style bawaan */
+a {
+  text-decoration: none;
+  background-color: transparent !important;
+}
+/* Efek halus saat search bar melebar */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Mempercantik tampilan dropdown */
+.dropdown-menu {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+/* Sembunyikan scrollbar untuk semua elemen dengan class no-scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
